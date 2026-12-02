@@ -1,6 +1,6 @@
 # Hi, I'm JDReach 👋
 
-I make game mods, gamemodes and tools, mostly for Garry's Mod. Everything here is open source.
+I make game mods, gamemodes and tools. Everything here is open source.
 
 ## Projects
 
@@ -8,9 +8,7 @@ I make game mods, gamemodes and tools, mostly for Garry's Mod. Everything here i
 
 | Project | Description |
 |---|---|
-| [CoHammer GMod Editor](https://github.com/JDReachDev/cohammer-gmod) | Co-op, Hammer-style map editor inside Garry's Mod: brushes, terrain, entities, I/O logic, 2D/3D views, VMF export and BSP compiling from the game. **In development** |
 | [LastBattleRoyale](https://github.com/JDReachDev/LastBattleRoyale) | Battle royale gamemode ([Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1549863126)) |
-| [JZombie Survival](https://github.com/JDReachDev/JZombie-Survival) | Wave survival gamemode with a shop, barricades and an economy |
 | [JDeathmatch](https://github.com/JDReachDev/JDeathmatch) | Custom deathmatch gamemode |
 
 ### Other games
